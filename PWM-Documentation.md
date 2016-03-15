@@ -2,7 +2,7 @@
 
 PWM will work on any platform that meets the following minimum requiremen:
 * Java J2SE v1.7 or greater.
-* Java Application Server - Java Servlet Container v3.0 (Apache Tomcat v6x or greater).
+* Java Application Server - Java Servlet Container v3.0 (Apache Tomcat v7 or greater).
 * 512 MB of Java heap memory. Heavily utilized sites may require larger heap sizes.
 * 5 GB of disk space for the LocalDB for default configurations.
 In most cases, the full Java JDK is required to both run and compile PWM.  The JRE does not have the neccessary libraries to compile JSP pages.  Consult your java application server for more information.
