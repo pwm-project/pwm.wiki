@@ -26,7 +26,7 @@
 * Extract pwm.war and copy to tomcat webapps folder (for 64bit os, default is at: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps)
 * Apache should automatically create the "pwm" directory under webapps, and extract the application inside.
 * Now we have to edit the pwm/WEB-INF/web.xml file, to change the applicationPath parameter, see reference in the following link: [http://www.pwm-project.org/pwm/public/reference/environment.jsp](http://www.pwm-project.org/pwm/public/reference/environment.jsp)<br /><br />I used a relative path which should work if you deployed it by this guide:<br />
-`<param-name>applicationPath</param-name>`
+`<param-name>applicationPath</param-name>`<BR />
 `<param-value>webapps\pwm\WEB-INF</param-value>`
 
 * You can now start the configuration script by going to: [http://localhost:8080/pwm/config/ConfigManager](http://localhost:8080/pwm/config/ConfigManager)
