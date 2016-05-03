@@ -41,10 +41,10 @@ To implement this, you can use the web service action to submit either:
 | @RandomChar:length:characters@ | Random characters, where length is the number of random characters to generate and characters is the list of characters to be used as random characters.                                                                        |
 | @Encode:type:[\[value\]]@        | Encode a value using the specified type of encoding, where type is the type of encoding and where value is the value to encode. The value may include other macros. Types permitted are urlPath, urlParameter and base64.       |
 
-Note: Parameters that need to include a literal @ or : character must escape these characters with a preceding / such as /@ or /:
+* **Note:** Parameters that need to include a literal @ or : character must escape these characters with a preceding / such as /@ or /:
 
-
-**Here is an example of such implementation:**<BR />
+<BR />
+## Here is an example of such implementation:<BR />
 * **Action:** Post Password change action<BR />
 * **Name:** UpdateToLegacyUserDB<BR />
 * **Type:** webservice<BR />
