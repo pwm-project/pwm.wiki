@@ -46,11 +46,11 @@ To implement this, you can use the web service action to submit either:
 
 <BR />
 ## Here is an example of such implementation:<BR />
-* **Action:** Post Password change action<BR />
-* **Name:** UpdateToLegacyUserDB<BR />
-* **Type:** webservice<BR />
-* **HTTP Method:** Post<BR />
-* **HTTP Headers**: Content-Type:application/x-www-form-urlencoded<BR />
+* **Action:** `Post Password change action`<BR />
+* **Name:** `UpdateToLegacyUserDB`<BR />
+* **Type:** `webservice`<BR />
+* **HTTP Method:** `Post`<BR />
+* **HTTP Headers**: `Content-Type:application/x-www-form-urlencoded`<BR />
 * **URL**: `http://services.example.com/pwreset`<BR />
 * **BODY**: `username=@User:ID@&password=@User:Password@&expire=@User:PwExpireTime:yyyy-MM-dd HH:mm:ss.SSS@&requestfrom=@&Site:Host@&auth=12345678901234567890<BR />`
 
