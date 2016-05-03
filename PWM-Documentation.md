@@ -15,3 +15,8 @@ Some administrators may chose to integrate Apache Tomcat with Apache Web Server,
 PWM works with reverse proxy servers, even those that perform URL rewriting.
 
 Some operating systems come equipped with a pre-installed version of Apache Tomcat and Java. Some administrators prefer to use the operating system instance of tomcat while others prefer a standalone tomcat instance for PWM. Keep in mind that the default tomcat settings found on Apache Tomcat downloaded directly from Apache's website are used to test and develop PWM.  Conversely, some operating system delivered tomcat configurations can cause problems for PWM.
+
+# Installation
+
+## Windows Installation Instructions:
+[Windows Installation Instructions Page](https://github.com/pwm-project/pwm/wiki/Installation-on-Windows-OS)
