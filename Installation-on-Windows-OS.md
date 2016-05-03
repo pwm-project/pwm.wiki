@@ -27,7 +27,7 @@
 * Apache should automatically create the "pwm" directory under webapps, and extract the application inside.
 * Now we have to edit the pwm/WEB-INF/web.xml file, to change the applicationPath parameter, see reference in the following link:
 
-[applicationPath environment](http://www.pwm-project.org/pwm/public/reference/environment.jsp)
+[http://www.pwm-project.org/pwm/public/reference/environment.jsp](http://www.pwm-project.org/pwm/public/reference/environment.jsp)
 
 I used a relative path which should work if you deployed it by this guide:
 <param-name>applicationPath</param-name>
