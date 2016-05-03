@@ -8,20 +8,20 @@
 * Start the configuration wizard by going to the default application url.
 
 # Installation Procedure:
-## JRE:
+### ## JRE:
 * JRE8u92 worked good for me (should use the latest).
 * Download JRE from: [Download JRE8 From Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
 * Choose the right installer for your platform (32/64 Bit), from the latest version.
 * Install JRE with default settings 
 
-Tomcat:
+### Tomcat:
 * 8.0.33 worked good for me (should try latest).
 * Download Tomcat8 from: [Download Tomcat 8 From Apache](https://tomcat.apache.org/download-80.cgi)
 * Should choose: 32-bit/64-bit Windows Service Installer
 * Install Tomcat, unselect install the Web Manager application (we dont need it).
 * Start the Tomcat service, and set the start action to Automatic.
 
-PWM:
+### PWM:
 * Download PWM current latest build from: [Download PWM Latest current build](http://www.pwm-project.org/artifacts/pwm/)
 * Extract pwm.war and copy to tomcat webapps folder (for 64bit os, default is at: C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps)
 * Apache should automatically create the "pwm" directory under webapps, and extract the application inside.
