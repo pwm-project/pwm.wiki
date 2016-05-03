@@ -1,4 +1,5 @@
-# Post Change Actions
+# Creating a post password change action, that posts to a web service
+
 Some of the various product modules allows the admin to configure Actions to be performed after the module successfully performed a function, for example: After User Change Password, User Registration, User Change Forgotten Password and so on.
 
 This is a neat feature that allows you to communicate with an external web service to extend the functionality of PWM - 
