@@ -8,7 +8,7 @@
 * Start the configuration wizard by going to the default application url.
 
 # Installation Procedure:
-### ## JRE:
+### JRE:
 * JRE8u92 worked good for me (should use the latest).
 * Download JRE from: [Download JRE8 From Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
 * Choose the right installer for your platform (32/64 Bit), from the latest version.
