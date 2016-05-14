@@ -59,3 +59,5 @@ The "pwreset" application on the above example services url, does the processing
 **Notice** how we used the [SimpleDateFormat](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html) pattern to carefully pass the User's password expiry time in the format our app expects to receive it.
 
 **Notice** you can test a Macro in the context of the logged on admin user, if you edit the configuration and press the _magic-wand_ icon on the action bar on the top.
+
+**Notice** I had an issue changing the HTTP Method to Post on the UI. Luckily there is a workaround: create the get action, then go to the server and change it manually in `webapps/pwm/WEB-INF/PwmConfiguration.xml` from get to post, and then go into configuration editor ui again. the form will show the body part, and HTTP method will remain on post.
