@@ -1,8 +1,7 @@
 You can force any login that is made through CAS to be interrupted by PWM by using a "checkAll" method within PWM. If any "force" options are selected within PWM then these items will be checked and the user, before going on to their destination, will have to update their information.
 
 #Requirements:
-PWM setup using CAS SSO for Login, refer to old Admin guide to setup PWM for SSO using clearPass.
-[Old Admin Guide](https://docs.google.com/document/d/1BBHPcOUxZytrqncYFInTaY2PXgW5p1EmzwV8zcpspRg/pub)
+PWM setup using CAS SSO for Login, refer to [Old Admin Guide](https://docs.google.com/document/d/1BBHPcOUxZytrqncYFInTaY2PXgW5p1EmzwV8zcpspRg/pub) to setup PWM for SSO using clearPass.
 
 ##Create a new JSP Page
 Under cas/WEB-INF/view/jsp/default/ui create a new page, for example, myserviceInterruptView.jsp . Within that page simply add the below. "application.domain.com" is your application that is registered in CAS as an authorized service.
