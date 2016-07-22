@@ -21,7 +21,7 @@ Under cas/WEB-INF/classes/default_views.properties add your new page that you cr
 ##Modify login-webflow.xml
 Under cas/WEB-INF/ edit login-webflow.xml 
 
-###change "generateServiceTicket"> block
+###within the "generateServiceTicket"> block
 
 From
 >transition on="success" to ="warn"
