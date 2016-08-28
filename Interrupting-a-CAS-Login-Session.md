@@ -6,8 +6,14 @@ PWM setup using CAS SSO for Login, refer to [Old Admin Guide](https://docs.googl
 ##Info:
 Check PWM for a redirect whitelist under Settings > Security > Web Security > Redirect Whitelist
 
+##Commands for check action.
+checkExpire - Checks password expiration only  
+checkResponses - Checks if security questions have been configured  
+checkProfile - Checks the user's profile with the defined settings in the Update Profile module  
+checkAll - Checks everything
+
 ##Create a new JSP Page
-Under cas/WEB-INF/view/jsp/default/ui create a new page, for example, myserviceInterruptView.jsp . Within that page simply add the below. "application.domain.com" is your application that is registered in CAS as an authorized service.
+Under cas/WEB-INF/view/jsp/default/ui create a new page, for example, myserviceInterruptView.jsp . Within that page simply add the below. "application.domain.com" is your application that is registered in CAS as an authorized service. After 'processAction' is where you want to put the command.
 
     <%
     String redirectURL=
