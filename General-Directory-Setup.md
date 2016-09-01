@@ -48,53 +48,18 @@ In order to function correctly, PWM needs a number of attributes for application
 
 The table below shows the required attributes with the suggested (default) names and object identifiers.
 
-<table>
-<tr>
-<th>Name</th>
-<th>OID</th>
-<th>Type</th>
-<th>Single</th>
-</tr>
-<tr>
-<td>pwmEventLog</td>
-<td>1.3.6.1.4.1.35015.1.2.1</td>
-<td>OctetString</td>
-<td>N</td>
-</tr>
-<tr>
-<td>pwmResponseSet</td>
-<td>1.3.6.1.4.1.35015.1.2.2</td>
-<td>OctetString</td>
-<td>N</td>
-</tr>
-<tr>
-<td>pwmLastPwdUpdate</td>
-<td>1.3.6.1.4.1.35015.1.2.3</td>
-<td>Time</td>
-<td>Y</td>
-</tr>
-<tr>
-<td>pwmGUID</td>
-<td>1.3.6.1.4.1.35015.1.2.4</td>
-<td>DirectoryString</td>
-<td>Y</td>
-</tr>
-</table>
+| Name             | OID                     | Type            | Single |
+|------------------|-------------------------|-----------------|--------|
+| pwmEventLog      | 1.3.6.1.4.1.35015.1.2.1 | OctetString     | N      |
+| pwmResponseSet   | 1.3.6.1.4.1.35015.1.2.2 | OctetString     | N      |
+| pwmLastPwdUpdate | 1.3.6.1.4.1.35015.1.2.3 | Time            | Y      |
+| pwmGUID          | 1.3.6.1.4.1.35015.1.2.4 | DirectoryString | Y      |
 
 Next, an auxiliary object class needs to be defined that allows the attributes.
 
-<table>
-<tr>
-<th>Name</th>
-<th>OID</th>
-<th>Type</th>
-</tr>
-<tr>
-<td>pwmUser</td>
-<td>1.3.6.1.4.1.35015.1.1.1</td>
-<td>Auxiliary</td>
-</tr>
-</table>
+| Name    | OID                     | Type      |
+|---------|-------------------------|-----------|
+| pwmUser | 1.3.6.1.4.1.35015.1.1.1 | Auxiliary |
 
 Of course, you are free to select different or existing attributes and object classes, but you need to update the PWM configuration.
 
