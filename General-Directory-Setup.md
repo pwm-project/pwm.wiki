@@ -41,3 +41,140 @@ Now locate the certificate database. It is located in `$JAVA_HOME/lib/security/c
 
 The `keytool` will ask for a password, which is `changeit` by default.
 After importing the certificate, restart you application server.
+
+## Schema changes ##
+
+In order to function correctly, PWM needs a number of attributes for application specific data storage. In theory, one could use existing, unused attributes of the right type, but to keep the directory clean and well organized, it is recommended to add new attributes to the directory schema.
+
+The table below shows the required attributes with the suggested (default) names and object identifiers.
+
+<table>
+<tr>
+<th>Name</th>
+<th>OID</th>
+<th>Type</th>
+<th>Single</th>
+</tr>
+<tr>
+<td>pwmEventLog</td>
+<td>1.3.6.1.4.1.35015.1.2.1</td>
+<td>OctetString</td>
+<td>N</td>
+</tr>
+<tr>
+<td>pwmResponseSet</td>
+<td>1.3.6.1.4.1.35015.1.2.2</td>
+<td>OctetString</td>
+<td>N</td>
+</tr>
+<tr>
+<td>pwmLastPwdUpdate</td>
+<td>1.3.6.1.4.1.35015.1.2.3</td>
+<td>Time</td>
+<td>Y</td>
+</tr>
+<tr>
+<td>pwmGUID</td>
+<td>1.3.6.1.4.1.35015.1.2.4</td>
+<td>DirectoryString</td>
+<td>Y</td>
+</tr>
+</table>
+
+Next, an auxiliary object class needs to be defined that allows the attributes.
+
+<table>
+<tr>
+<th>Name</th>
+<th>OID</th>
+<th>Type</th>
+</tr>
+<tr>
+<td>pwmUser</td>
+<td>1.3.6.1.4.1.35015.1.1.1</td>
+<td>Auxiliary</td>
+</tr>
+</table>
+
+Of course, you are free to select different or existing attributes and object classes, but you need to update the PWM configuration.
+
+## Users, groups and permissions ##
+
+PWM needs, apart from the “normal” users, a set of “special” users and groups to perform certain actions. The sections below give an overview of the types of users and/or groups that must an may be set up. Some user/group types are optional and only necessary if a certain module is enabled.
+
+Depending on you organization and separation of duties, it is possible to create new users or groups for the guest administrator or helpdesk functions or share the permissions with the PWM administrators.
+
+Normal users must be allowed to self-modify their own password, pwmResponseSet and other attributes that are configured for the module Update Profile, if enabled.
+
+### PWM Proxy User ###
+
+The proxy user performs most actions, especially when no user is authenticated within the session.
+Actions that the proxy user performs are:
+
+* Looking up users
+* Testing LDAP connections
+* Validation of attributes and security questions during Password reset
+* Reading user data
+* (Re)setting passwords
+* Creating new accounts (if New User module is enabled)
+
+The proxy user therefor needs access to the users in the user subtree and be able to read and write:
+
+* objectClass
+* userPassword or equivalent password attributes
+* pwmEventLog, pwmLastPwdUpdate, pwmGUID (or other configured attributes)
+
+Additionally, the proxy user needs to have read access to most other attributes of normal users.
+
+#### User/Group ####
+U
+
+#### Module ####
+ALL
+
+### PWM Administrators ###
+
+PWM administrators can be a single user or a group of users. An administrator needs read access to the user tree of the directory, but actually does nothing to modify them. A PWM administrator can access administrative functions withing PWM, but is not a directory administrator.
+
+#### User/Group ####
+U/G
+
+#### Module ####
+ALL
+
+### Test User ###
+Periodically, PWM tries to connect to the directory server en perform standard actions. In order to do this, PWM uses a test user account. PWM tries to set the password, perform login, etc.
+
+The test user is a normal user account, that must be allowed to modify it’s own password and some attributes.
+
+#### User/Group ####
+U
+
+#### Module ####
+ALL
+
+### Guest Administrators ###
+
+If the Guest Registration module is selected, a user or group must be allowed to perform these action. The user(s) must be granted directory permissions to:
+
+* create users in a selected guest subtree
+* read/set attributes and passwords for the guest accounts
+
+#### User/Group ####
+U/G
+
+#### Module ####
+Guest Registration
+
+### Helpdesk Employees ###
+
+If the Helpdesk module is enabled, a special user or group is allowed to access this module. Helpdesk employees are allowed and should be given directory permissions to view user account data, password modification and login data (not the password itself!), like last login, last password change, account status, etc., and to set a new password if necessary.
+
+#### User/Group ####
+U/G
+
+#### Module ####
+Helpdesk
+
+
+
