@@ -21,6 +21,8 @@ Some operating systems come equipped with a pre-installed version of Apache Tomc
 ## Windows Installation Instructions:
 [Windows Installation Instructions Page](https://github.com/pwm-project/pwm/wiki/Installation-on-Windows-OS)
 
+# [[General Directory Setup|General-Directory-Setup]]
+
 # Customization
 
 ## Post change actions to external webservice
