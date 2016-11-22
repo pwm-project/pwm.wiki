@@ -1,4 +1,4 @@
-#To Upgrade PWM follow the steps outlined below:
+#Upgrade PWM:
 
 ##Linux
 
