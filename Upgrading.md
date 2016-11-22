@@ -1,4 +1,6 @@
-To Upgrade PWM follow the steps outlined below:
+#To Upgrade PWM follow the steps outlined below:
+
+##Linux
 
 1. Stop the tomcat service
 
