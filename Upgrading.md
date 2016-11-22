@@ -21,3 +21,5 @@
 9. Copy LocalDB and PwmConfiguration.xml back to webapps/pwm/WEB-INF/
 
 10. Start tomcat
+
+##Windows
