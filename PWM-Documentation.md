@@ -18,6 +18,17 @@ Some operating systems come equipped with a pre-installed version of Apache Tomc
 
 # Installation
 
+## Building PWM Password Self Service from Source:
+PWM uses Maven to manage packages and dependencies. Maven can also create a war file for deployment
+
+To build the package, execute the mvn package command:
+
+`mvn package`
+
+The final result will be generated in the sub directory "target".
+In this directory, you can find the appropriate war file 
+> pwm-1.8.0-SNAPSHOT.war
+
 ## Windows Installation Instructions:
 [Windows Installation Instructions Page](https://github.com/pwm-project/pwm/wiki/Installation-on-Windows-OS)
 
