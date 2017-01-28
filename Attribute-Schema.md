@@ -1,5 +1,6 @@
-The below are the attributes needed if you want to store data from pwm in Active Directory. The below is a known list, as of October 2016 builds. There might have been additional added.
+The below are the attributes needed if you want to store data from pwm. The below is a known list, as of October 2016 builds. There might have been additional added.
 
+###Active Directory
 ####GUID:
 Syntax: 2.5.5.12 String(Unicode)  
 Single Valued: False
@@ -23,3 +24,6 @@ Single Valued: False
 ####OTP Secret:
 Syntax: 2.5.5.10 String(Octet)  
 Single Valued: False
+
+##OpenLDAP/OpenDJ
+Contribute your schema!
