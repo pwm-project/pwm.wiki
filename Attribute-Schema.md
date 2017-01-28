@@ -3,11 +3,11 @@ The below are the attributes needed if you want to store data from pwm. The belo
 ###Active Directory
 ####GUID:
 Syntax: 2.5.5.12 String(Unicode)  
-Single Valued: False
+Single Valued: True
 
 ####Password Last Update:
 Syntax: 2.5.5.11 String(UTC-Time), String(Generalized-Time)  
-Single Valued: False
+Single Valued: True
 
 ####Challenge Responses:
 Syntax: 2.5.5.10 String(Octet)  
