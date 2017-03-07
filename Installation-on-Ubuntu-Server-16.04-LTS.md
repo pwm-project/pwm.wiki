@@ -40,12 +40,12 @@ Installing on Linux server is a breeze. This installation guide is specifically 
 
   7. Setup Environmental Variables, here is what I did to get this working  
       * Run the following commands (change the user!)  
-        `sudo mkdir /home/user/pwm-data/`  <-- Creates folder
-        `sudo chmod g+w /home/user/pwm-data/`  <-- Changes file permissions for group
-        `sudo usermod -a -G user tomcat8'   <-- Allow tomcat8 user access to folder
+        `sudo mkdir /home/user/pwm-data/`  <-- Creates folder  
+        `sudo chmod g+w /home/user/pwm-data/`  <-- Changes file permissions for group  
+        `sudo usermod -a -G user tomcat8`   <-- Allow tomcat8 user access to folder  
         `export PWM_APPLICATIONPATH='/home/user/pwm-data'`  
-      * Edit the pwm web.xml file to point to the pwm-data folder, change the user!
-        `sudo vi /var/lib/tomcat8/webapps/pwm/WEB-INF/web.xml`
+      * Edit the pwm web.xml file to point to the pwm-data folder, change the user!  
+        `sudo vi /var/lib/tomcat8/webapps/pwm/WEB-INF/web.xml`  
            `<context-param>`  
               `<description>`  
                   `Explicit location of application working directory. If a relative path is specified,`   
