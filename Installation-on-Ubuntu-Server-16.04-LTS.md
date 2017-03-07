@@ -35,12 +35,34 @@ Installing on Linux server is a breeze. This installation guide is specifically 
   6. Install PWM, I installed version 1.8, 1.7.1 is really old and I don't suggest it  
       * Download the latest version from https://github.com/pwm-project/pwm  
       * Go to http://server-ip:8080/manager/html in your browser and login when prompted  
-      * Use the gui to install the pwm war file, if issues then use FileZilla to upload to the webapps folder  
+      * Use the gui to install the pwm war file, if issues then use FileZilla to upload to the webapps folder
           located at `/var/lib/tomcat8/webapps/` on my install  
 
-  7. Setup Environmental Variables  
-      * 
-     
+  7. Setup Environmental Variables, here is what I did to get this working  
+      * Run the following commands (change the user!)  
+        `sudo mkdir /home/user/pwm-data/`  <-- Creates folder
+        `sudo chmod g+w /home/user/pwm-data/`  <-- Changes file permissions for group
+        `sudo usermod -a -G user tomcat8'   <-- Allow tomcat8 user access to folder
+        `export PWM_APPLICATIONPATH='/home/user/pwm-data'`  
+      * Edit the pwm web.xml file to point to the pwm-data folder, change the user!
+        `sudo vi /var/lib/tomcat8/webapps/pwm/WEB-INF/web.xml`
+           `<context-param>`  
+              `<description>`  
+                  `Explicit location of application working directory. If a relative path is specified,`   
+                  `it is relative to the deployed applications base directory.`  
+              `</description>`
+             `<param-name>applicationPath</param-name>`  
+             `<param-value>/home/user/pwm-data</param-value>`  
+           `</context-param>`  
+      * Restart tomcat8  
+         `sudo service tomcat8 restart`    
+
+  8. Now go to http://server-ip:8080/pwm/  
+      * Configure pwm  
+      * I'll update later with more on PWM configuring, for now here is a guide I used but its for 1.7.1  
+         https://goo.gl/1PWh3i to get PWM up and running with some trial and error.  
+
+  9. That's it, enjoy PWM!!  
 
 
 Still a work in progress.......
