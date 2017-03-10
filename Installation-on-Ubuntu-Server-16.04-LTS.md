@@ -14,10 +14,15 @@ Installing on Linux server is a breeze. This installation guide is specifically 
      * Edit tomcat permissions to use a browser to install war files, pwm in this case later on  
        `sudo vi \TOMCAT_HOME\conf\tomcat-users.xml`  
       Make your file look like the following, changing username and password. Used to login to gui, step 6.
+
          `<role rolename="manager-gui"/>`  
          `<role rolename="admin-gui"/>`  
          `<role rolename="manager-script"/>`  
          `<user username="username" password="password" roles="manager-gui,admin-gui,manager-script"/>`  
+
+     * Install haveged entropy gathering daemon to greatly reduce tomcat startup delays 
+      `sudo apt-get install -y haveged`  
+
      
   3. Install PHPMyAdmin, Not required but helps manage MySQL with a browser gui  
 
