@@ -21,6 +21,7 @@ Installing on Linux server is a breeze. This installation guide is specifically 
          `<user username="username" password="password" roles="manager-gui,admin-gui,manager-script"/>`  
 
      * Install haveged entropy gathering daemon to greatly reduce tomcat startup delays 
+
       `sudo apt-get install -y haveged`  
 
      
