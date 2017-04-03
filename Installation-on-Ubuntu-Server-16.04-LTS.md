@@ -58,7 +58,7 @@ Installing on Linux server is a breeze. This installation guide is specifically 
                   `it is relative to the deployed applications base directory.`  
               `</description>`
              `<param-name>applicationPath</param-name>`  
-             `<param-value>/home/user/pwm-data</param-value>`  
+             `<param-value>/home/<user>/pwm-data</param-value>`  
            `</context-param>`  
       * Restart tomcat8  
          `sudo service tomcat8 restart`    
@@ -70,6 +70,8 @@ Installing on Linux server is a breeze. This installation guide is specifically 
   
   9. Test away but when done configuring I highly suggest to secure with a cert! _**WARNING: Until you secure 
      your site passwords are being sent in the clear!**_
+      * To secure follow the Tomcat8 instructions to secure
+         *  https://tomcat.apache.org/tomcat-8.0-doc/ssl-howto.html
 
   10. That's it, enjoy PWM!!  
 
