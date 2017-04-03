@@ -46,8 +46,8 @@ Installing on Linux server is a breeze. This installation guide is specifically 
 
   7. Setup Environmental Variables, here is what I did to get this working  
       * Run the following commands (change the user!)  
-        `sudo mkdir /home/user/pwm-data/`  <-- Creates folder  
-        `sudo chmod g+w /home/user/pwm-data/`  <-- Changes file permissions for group  
+        `sudo mkdir /home/<user>/pwm-data/`  <-- Creates folder  
+        `sudo chmod g+w /home/<user>/pwm-data/`  <-- Changes file permissions for group  
         `sudo usermod -a -G user tomcat8`   <-- Allow tomcat8 user access to folder  
         `export PWM_APPLICATIONPATH='/home/user/pwm-data'`  
       * Edit the pwm web.xml file to point to the pwm-data folder, change the user!  
@@ -67,8 +67,11 @@ Installing on Linux server is a breeze. This installation guide is specifically 
       * Configure pwm  
       * I'll update later with more on PWM configuring, for now here is a guide I used but its for 1.7.1  
          https://goo.gl/1PWh3i to get PWM up and running with some trial and error.  
+  
+  9. Test away but when done configuring I highly suggest to secure with a cert! _**WARNING: Until you secure 
+     your site passwords are being sent in the clear!**_
 
-  9. That's it, enjoy PWM!!  
+  10. That's it, enjoy PWM!!  
 
 
 Still a work in progress.......
