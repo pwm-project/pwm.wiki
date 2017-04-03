@@ -70,7 +70,7 @@ Installing on Linux server is a breeze. This installation guide is specifically 
   
   9. Test away but when done configuring I highly suggest to secure with a cert! _**WARNING: Until you secure 
      your site passwords are being sent in the clear!**_
-      * To secure follow the Tomcat8 instructions to secure
+      * To secure follow the Tomcat8 instructions below
          *  https://tomcat.apache.org/tomcat-8.0-doc/ssl-howto.html
 
   10. That's it, enjoy PWM!!  
