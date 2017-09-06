@@ -6,6 +6,8 @@ PWM 1.7+ - You will need to define PWM_APPLICATIONPATH environment variable. You
 
 PWM 1.8+ - Your config files and LocalDB would be located where you defined PWM_APPLICATIONPATH and not necessarily in /WEB-INF/. For example, PWM_APPLICATIONPATH=/opt/pwmdata then /opt/pwmdata would replace /WEB-INF/ below.
 
+JDK Version - Ensure you update your JDK if needed.
+
 1. Stop the tomcat service
 
 2. Copy your pwm application directory to a location outside of tomcat
