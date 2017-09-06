@@ -1,6 +1,6 @@
-#Upgrade PWM:
+# Upgrade PWM:
 
-##Linux
+## Linux
 
 1. Stop the tomcat service
 
@@ -22,4 +22,4 @@
 
 10. Start tomcat
 
-##Windows
+## Windows
