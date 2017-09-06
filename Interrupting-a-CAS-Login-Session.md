@@ -1,7 +1,7 @@
 You can force any login that is made through CAS to be interrupted by PWM by using a "checkAll" method within PWM. If any "force" options are selected within PWM then these items will be checked and the user, before going on to their destination, will have to update their information.
 
 # Requirements:
-PWM setup using CAS SSO for Login, refer to [Old Admin Guide](https://docs.google.com/document/d/1BBHPcOUxZytrqncYFInTaY2PXgW5p1EmzwV8zcpspRg/pub) to setup PWM for SSO using clearPass.
+PWM setup using CAS SSO for Login with clearPass
 
 ## Info:
 Check PWM for a redirect whitelist under Settings > Security > Web Security > Redirect Whitelist
