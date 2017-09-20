@@ -8,6 +8,12 @@ Installing on Linux server is a breeze. This installation guide is specifically 
       `sudo apt-get install -y mysql-server`  
      * Install PHP  
       `sudo apt-get install -y php5 libapache2-mod-php5`  
+       (Ubuntu 16.04 comes with PHP7 as default, so if there happens
+        "E: Package 'php5' has no installation candiate."
+        Errors, Add following PPA.
+        `sudo add-apt-repository ppa:ondrej/php`
+        `sudo apt-get install -y php5.6 libapache2-mod-php5.6`)
+       
 
   2. Install Tomcat8 & Tomcat8 Tools  
      `sudo apt-get install -y tomcat8 tomcat8-docs tomcat8-examples tomcat8-admin` 
