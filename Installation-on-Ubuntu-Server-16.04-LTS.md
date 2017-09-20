@@ -11,6 +11,7 @@ Installing on Linux server is a breeze. This installation guide is specifically 
        (Ubuntu 16.04 comes with PHP7 as default, so if there happens
         "E: Package 'php5' has no installation candiate."
         Errors, Add following PPA.
+
         `sudo add-apt-repository ppa:ondrej/php`
         `sudo apt-get install -y php5.6 libapache2-mod-php5.6`)
        
