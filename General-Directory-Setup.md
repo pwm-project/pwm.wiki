@@ -46,7 +46,7 @@ After importing the certificate, restart you application server.
 
 In order to function correctly, PWM needs a number of attributes for application specific data storage. In theory, one could use existing, unused attributes of the right type, but to keep the directory clean and well organized, it is recommended to add new attributes to the directory schema.
 
-See [Attribute Schema](https://github.com/pwm-project/pwm/wiki/Attribute-Schema) for Active Directory
+See [Attribute Schema](https://github.com/pwm-project/pwm/wiki/Attribute-Schema) for Active Directory and others
 
 The table below shows the required attributes with the suggested (default) names and object identifiers.
 
