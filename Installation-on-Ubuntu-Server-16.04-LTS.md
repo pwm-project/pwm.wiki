@@ -10,20 +10,20 @@ Installing on Linux server is a breeze. This installation guide is specifically 
       `sudo apt-get install -y php libapache2-mod-php`
 
   1. Install Tomcat8 & Tomcat8 Tools  
-     `sudo apt-get install -y tomcat8 tomcat8-docs tomcat8-examples tomcat8-admin` 
-     * Edit tomcat permissions to use a browser to install war files, pwm in this case later on  
-       `sudo vi \TOMCAT_HOME\conf\tomcat-users.xml`  
-      Make your file look like the following, changing username and password. Used to login to gui, step 6.
+     `sudo apt-get install -y tomcat8 tomcat8-docs tomcat8-examples tomcat8-admin`
 
+     * Add roles and a user to tomcat in order to install .war files trough the browser later on:
+       Edit `/etc/tomcat8/tomcat-users.xml` and add the following as children of `tomcat-users`
+         
          `<role rolename="manager-gui"/>`  
          `<role rolename="admin-gui"/>`  
          `<role rolename="manager-script"/>`  
-         `<user username="username" password="password" roles="manager-gui,admin-gui,manager-script"/>`  
+         `<user username="username" password="password" roles="manager-gui,admin-gui,manager-script"/>` 
 
-     * (Optional) Install haveged entropy gathering daemon to greatly reduce tomcat startup delays 
+     * Reboot tomcat for changes to take effect
+         `service tomcat8 restart`
 
-      `sudo apt-get install -y haveged`  
-
+     * Note: Restarting may take long (couple of minutes for me). You can install haveged entropy gathering daemon to greatly reduce tomcat startup delays, but this is not required: `sudo apt-get install -y haveged`
      
   1. Install PHPMyAdmin, Not required but helps manage MySQL with a browser gui  
 
