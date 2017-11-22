@@ -21,7 +21,7 @@ Installing on Linux server is a breeze. This installation guide is specifically 
          `<user username="username" password="password" roles="manager-gui,admin-gui,manager-script"/>` 
 
      * Reboot tomcat for changes to take effect
-         `service tomcat8 restart`
+         `sudo service tomcat8 restart`
 
      * Note: Restarting may take long (couple of minutes for me). You can install haveged entropy gathering daemon to greatly reduce tomcat startup delays, but this is not required: `sudo apt-get install -y haveged`
      
@@ -42,28 +42,25 @@ Installing on Linux server is a breeze. This installation guide is specifically 
       * Download the latest version from https://github.com/pwm-project/pwm and extract the pwm.war file
       * Go to http://server-ip:8080/manager/html in your browser and login when prompted with the credentials defined in `/etc/tomcat8/tomcat-users.xml`
       * Use the gui to install the pwm.war file
-         * If you have issues  issues with this, then you can upload it to the webapps folder
-          located at
+         * If you have issues  issues with this, then you can upload pwm.war to the webapps folder
+          located at `/var/lib/tomcat8/webapps/` instead
 
-            `/var/lib/tomcat8/webapps/`
+  1. Create a folder for pwm to store config files and add it's path to pwm.
+      * Create a folder somewhere and make 'tomcat8' the owner
+          * Example commands if you want to create the folder in `/media/pwm/`:
+            ```
+            mkdir /media/pwm/
+            chown tomcat8 /media/pwm/
+            ```
+      * tell pwm about the newly created folder:
+          * edit `/var/lib/tomcat8/webapps/pwm/WEB-INF/web.xml` and replace `unspecified` with the path to the                                   newly created folder
 
-  1. Setup Environmental Variables, here is what I did to get this working  
-      * Run the following commands (change the user!)  
-        `sudo mkdir /home/<user>/pwm-data/`  <-- Creates folder  
-        `sudo chmod g+w /home/<user>/pwm-data/`  <-- Changes file permissions for group  
-        `sudo usermod -a -G user tomcat8`   <-- Allow tomcat8 user access to folder  
-        `export PWM_APPLICATIONPATH='/home/user/pwm-data'`  
-      * Edit the pwm web.xml file to point to the pwm-data folder, change the user!  
-        `sudo vi /var/lib/tomcat8/webapps/pwm/WEB-INF/web.xml`  
-           `<context-param>`  
-              `<description>`  
-                  `Explicit location of application working directory. If a relative path is specified,`   
-                  `it is relative to the deployed applications base directory.`  
-              `</description>`
-             `<param-name>applicationPath</param-name>`  
-             `<param-value>/home/<user>/pwm-data</param-value>`  
-           `</context-param>`  
-      * Restart tomcat8  
+            ```
+            <param-name>applicationPath</param-name>  
+            <param-value>unspecified</param-value>
+            ```
+
+      * Restart tomcat8 for the changes to take effect
          `sudo service tomcat8 restart`    
 
   1. Now go to http://server-ip:8080/pwm/  
