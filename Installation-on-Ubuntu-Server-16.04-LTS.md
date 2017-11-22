@@ -38,11 +38,14 @@ Installing on Linux server is a breeze. This installation guide is specifically 
 
   1. Use PHPMyAdmin to create the pwm dB and pwm user (grant all privilages)  
 
-  1. Install PWM, I installed version 1.8, 1.7.1 is really old and I don't suggest it  
-      * Download the latest version from https://github.com/pwm-project/pwm  
-      * Go to http://server-ip:8080/manager/html in your browser and login when prompted  
-      * Use the gui to install the pwm war file, if issues then use FileZilla to upload to the webapps folder
-          located at `/var/lib/tomcat8/webapps/` on my install  
+  1. Install PWM through your webbrowser 
+      * Download the latest version from https://github.com/pwm-project/pwm and extract the pwm.war file
+      * Go to http://server-ip:8080/manager/html in your browser and login when prompted with the credentials defined in `/etc/tomcat8/tomcat-users.xml`
+      * Use the gui to install the pwm.war file
+         * If you have issues  issues with this, then you can upload it to the webapps folder
+          located at
+
+            `/var/lib/tomcat8/webapps/`
 
   1. Setup Environmental Variables, here is what I did to get this working  
       * Run the following commands (change the user!)  
