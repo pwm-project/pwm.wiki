@@ -1,11 +1,9 @@
-Installing on Linux server is a breeze. This installation guide is specifically for Ubuntu Server 16.04 LTS. But it should work for any recent Ubuntu or Debian based linux installation, make adjustments as needed. This guide is for using the MySQL database but you can use AD to store settings to but that is not in this guide.
+Installing on Linux server is a breeze. This installation guide is specifically for Ubuntu Server 16.04 LTS. But it should work for any recent Ubuntu or Debian based linux installation, make adjustments as needed. Pwm needs a MySql Database or AD to store some settings. This is not covered in this guide
 
-  1. Install L.A.M.P. (Linux, Apache, MySQL & PHP)  
+  1. Install the needed packages  
 
      * Install Apache2  
-      `sudo apt-get install -y apache2`  
-     * Install MySQL & configure when prompted (Don't forget your password!)   
-      `sudo apt-get install -y mysql-server`  
+      `sudo apt-get install -y apache2` 
      * Install PHP  
       `sudo apt-get install -y php libapache2-mod-php`
 
@@ -24,19 +22,6 @@ Installing on Linux server is a breeze. This installation guide is specifically 
          `sudo service tomcat8 restart`
 
      * Note: Restarting may take long (couple of minutes for me). You can install haveged entropy gathering daemon to greatly reduce tomcat startup delays, but this is not required: `sudo apt-get install -y haveged`
-     
-  1. Install PHPMyAdmin, Not required but helps manage MySQL with a browser gui  
-
-     `sudo apt-get install -y phpmyadmin`  
-      * In depth installation guide: https://goo.gl/Jb5fHW  
-
-  1. Install openSSH to allow using sFTP  
-      `sudo apt-get install -y openssh-server`  
-      * Make a backup copy of config (just in case)
-         `sudo cp /etc/ssh/sshd_config /etc/ssh/sshd_config.factory-defaults`  
-      That's it, SSH should be working. You can use FileZilla with sFTP to copy or edit files  
-
-  1. Use PHPMyAdmin to create the pwm dB and pwm user (grant all privilages)  
 
   1. Install PWM through your webbrowser 
       * Download the latest version from https://github.com/pwm-project/pwm and extract the pwm.war file
