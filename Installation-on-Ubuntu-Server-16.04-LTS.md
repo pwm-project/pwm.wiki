@@ -7,16 +7,9 @@ Installing on Linux server is a breeze. This installation guide is specifically 
      * Install MySQL & configure when prompted (Don't forget your password!)   
       `sudo apt-get install -y mysql-server`  
      * Install PHP  
-      `sudo apt-get install -y php5 libapache2-mod-php5`  
-       (Optional) Ubuntu 16.04 comes with PHP7 as default, so if there happens
-        "E: Package 'php5' has no installation candiate."
-        Errors, Add following PPA.
+      `sudo apt-get install -y php libapache2-mod-php`
 
-        `sudo add-apt-repository ppa:ondrej/php`
-        `sudo apt-get install -y php5.6 libapache2-mod-php5.6`
-       
-
-  2. Install Tomcat8 & Tomcat8 Tools  
+2. Install Tomcat8 & Tomcat8 Tools  
      `sudo apt-get install -y tomcat8 tomcat8-docs tomcat8-examples tomcat8-admin` 
      * Edit tomcat permissions to use a browser to install war files, pwm in this case later on  
        `sudo vi \TOMCAT_HOME\conf\tomcat-users.xml`  
