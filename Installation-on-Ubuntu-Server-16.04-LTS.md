@@ -9,7 +9,7 @@ Installing on Linux server is a breeze. This installation guide is specifically 
      * Install PHP  
       `sudo apt-get install -y php libapache2-mod-php`
 
-2. Install Tomcat8 & Tomcat8 Tools  
+  1. Install Tomcat8 & Tomcat8 Tools  
      `sudo apt-get install -y tomcat8 tomcat8-docs tomcat8-examples tomcat8-admin` 
      * Edit tomcat permissions to use a browser to install war files, pwm in this case later on  
        `sudo vi \TOMCAT_HOME\conf\tomcat-users.xml`  
@@ -25,26 +25,26 @@ Installing on Linux server is a breeze. This installation guide is specifically 
       `sudo apt-get install -y haveged`  
 
      
-  3. Install PHPMyAdmin, Not required but helps manage MySQL with a browser gui  
+  1. Install PHPMyAdmin, Not required but helps manage MySQL with a browser gui  
 
      `sudo apt-get install -y phpmyadmin`  
       * In depth installation guide: https://goo.gl/Jb5fHW  
 
-  4. Install openSSH to allow using sFTP  
+  1. Install openSSH to allow using sFTP  
       `sudo apt-get install -y openssh-server`  
       * Make a backup copy of config (just in case)
          `sudo cp /etc/ssh/sshd_config /etc/ssh/sshd_config.factory-defaults`  
       That's it, SSH should be working. You can use FileZilla with sFTP to copy or edit files  
 
-  5. Use PHPMyAdmin to create the pwm dB and pwm user (grant all privilages)  
+  1. Use PHPMyAdmin to create the pwm dB and pwm user (grant all privilages)  
 
-  6. Install PWM, I installed version 1.8, 1.7.1 is really old and I don't suggest it  
+  1. Install PWM, I installed version 1.8, 1.7.1 is really old and I don't suggest it  
       * Download the latest version from https://github.com/pwm-project/pwm  
       * Go to http://server-ip:8080/manager/html in your browser and login when prompted  
       * Use the gui to install the pwm war file, if issues then use FileZilla to upload to the webapps folder
           located at `/var/lib/tomcat8/webapps/` on my install  
 
-  7. Setup Environmental Variables, here is what I did to get this working  
+  1. Setup Environmental Variables, here is what I did to get this working  
       * Run the following commands (change the user!)  
         `sudo mkdir /home/<user>/pwm-data/`  <-- Creates folder  
         `sudo chmod g+w /home/<user>/pwm-data/`  <-- Changes file permissions for group  
@@ -63,17 +63,17 @@ Installing on Linux server is a breeze. This installation guide is specifically 
       * Restart tomcat8  
          `sudo service tomcat8 restart`    
 
-  8. Now go to http://server-ip:8080/pwm/  
+  1. Now go to http://server-ip:8080/pwm/  
       * Configure pwm  
       * I'll update later with more on PWM configuring, for now here is a guide I used but its for 1.7.1  
          https://goo.gl/1PWh3i to get PWM up and running with some trial and error.  
   
-  9. Test away but when done configuring I highly suggest to secure with a cert! _**WARNING: Until you secure 
+  1. Test away but when done configuring I highly suggest to secure with a cert! _**WARNING: Until you secure 
      your site passwords are being sent in the clear!**_
       * To secure follow the Tomcat8 instructions below
          *  https://tomcat.apache.org/tomcat-8.0-doc/ssl-howto.html
 
-  10. That's it, enjoy PWM!!  
+  1. That's it, enjoy PWM!!  
 
 
 Still a work in progress.......
