@@ -44,15 +44,15 @@ To implement this, you can use the web service action to submit either:
 
 * **Note:** Parameters that need to include a literal @ or : character must escape these characters with a preceding / such as /@ or /:
 
-<BR />
-## Here is an example of such implementation:<BR />
-* **Action:** `Post Password change action`<BR />
-* **Name:** `UpdateToLegacyUserDB`<BR />
-* **Type:** `webservice`<BR />
-* **HTTP Method:** `Post`<BR />
-* **HTTP Headers**: `Content-Type:application/x-www-form-urlencoded`<BR />
-* **URL**: `http://services.example.com/pwreset`<BR />
-* **BODY**: `username=@User:ID@&password=@User:Password@&expire=@User:PwExpireTime:yyyy-MM-dd HH:mm:ss.SSS@&requestfrom=@&Site:Host@&auth=12345678901234567890`<BR />
+
+## Here is an example of such implementation:
+* **Action:** `Post Password change action`
+* **Name:** `UpdateToLegacyUserDB`
+* **Type:** `webservice`
+* **HTTP Method:** `Post`
+* **HTTP Headers**: `Content-Type:application/x-www-form-urlencoded`
+* **URL**: `http://services.example.com/pwreset`
+* **BODY**: `username=@User:ID@&password=@User:Password@&expire=@User:PwExpireTime:yyyy-MM-dd HH:mm:ss.SSS@&requestfrom=@&Site:Host@&auth=12345678901234567890`
 
 The "pwreset" application on the above example services url, does the processing of the above data, and will set the password and password expiry in the legacy application accordingly.
 
