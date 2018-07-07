@@ -29,6 +29,12 @@ The final result will be generated in the sub directory "target".
 In this directory, you can find the appropriate war file 
 > pwm-1.8.0-SNAPSHOT.war
 
+### build Docker images
+
+To build the docker image, execute the mvn package like this:
+
+`mvn package -DskipDocker=False`
+
 ## Windows Installation Instructions:
 [Windows Installation Instructions Page](https://github.com/pwm-project/pwm/wiki/Installation-on-Windows-OS)
 
