@@ -38,11 +38,10 @@ Installing on Linux server is a breeze. This installation guide is specifically 
             chown tomcat8 /media/pwm/
             ```
       * tell pwm about the newly created folder:
-          * edit `/var/lib/tomcat8/webapps/pwm/WEB-INF/web.xml` and replace `unspecified` with the path to the                                   newly created folder
+          * edit `/etc/default/tomcat8` and add in the top line the below then save it
 
             ```
-            <param-name>applicationPath</param-name>  
-            <param-value>unspecified</param-value>
+            PWM_APPLICATIONPATH=/media/pwm
             ```
 
       * Restart tomcat8 for the changes to take effect
