@@ -43,6 +43,10 @@ Installing on Linux server is a breeze. This installation guide is specifically 
             ```
             PWM_APPLICATIONPATH=/media/pwm
             ```
+      * Note: If you rename the war for example to password.war, pwd.war, or idm.war, change PWM_ to your wars name like below
+
+
+            PASSWORD_APPLICATIONPATH=/media/pwm
 
       * Restart tomcat8 for the changes to take effect
          `sudo service tomcat8 restart`    
