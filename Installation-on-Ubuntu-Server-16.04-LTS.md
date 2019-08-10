@@ -29,6 +29,7 @@ Installing on Linux server is a breeze. This installation guide is specifically 
       * Use the gui to install the pwm.war file
          * If you have issues  issues with this, then you can upload pwm.war to the webapps folder
           located at `/var/lib/tomcat8/webapps/` instead
+      * You will get `5083 ERROR_ENVIRONMENT_ERROR (application path is not specified)` on the site, please follow next step
 
   1. Create a folder for pwm to store config files and add it's path to pwm.
       * Create a folder somewhere and make 'tomcat8' the owner
