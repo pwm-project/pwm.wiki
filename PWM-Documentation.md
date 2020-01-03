@@ -1,16 +1,14 @@
 # PWM Requirements
 
+=== pwm.war distribution ===
 PWM will work on any platform that meets the following minimum requirements:
-* Java J2SE v1.8 or greater.
+* Java SE 8 or greater.  We recommend [AdoptOpenJDK](https://adoptopenjdk.net/).
 * Java Application Server - Java Servlet Container v3.0 (Apache Tomcat v7 or greater).
-* 512 MB of Java heap memory. Heavily utilized sites may require larger heap sizes.
+* 512 MB of Java heap memory. Heavily utilized sites may require larger heap sizes up to 1GB.
 * 5 GB of disk space for the LocalDB for default configurations.
-In most cases, the full Java JDK is required to both run and compile PWM.  The JRE does not have the neccessary libraries to compile JSP pages.  Consult your java application server for more information.
-PWM does not require a web server. 
 
 PWM is only tested with Apache Tomcat v7 and higher.  Other application servers may or may not work.
 
-Some administrators may chose to integrate Apache Tomcat with Apache Web Server, Microsoft IIS or other web server, but that is beyond the scope of this document. 
 
 PWM works with reverse proxy servers, even those that perform URL rewriting.
 
