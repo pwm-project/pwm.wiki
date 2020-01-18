@@ -65,5 +65,5 @@ Installing on Linux server is a breeze. This installation guide is specifically 
   1. That's it, enjoy PWM!!  
 
 
-Still a work in progress.......
+Still a work in progress......
     
