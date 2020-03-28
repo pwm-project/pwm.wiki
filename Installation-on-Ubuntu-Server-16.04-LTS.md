@@ -1,4 +1,4 @@
-Installing on Linux server is a breeze. This installation guide is specifically for Ubuntu Server 16.04 LTS. But it should work for any recent Ubuntu or Debian based linux installation, make adjustments as needed. Pwm needs a MySql Database or AD to store some settings. This is not covered in this guide
+Installing on Linux server is a breeze. This installation guide is specifically for Ubuntu Server 16.04 LTS. But it should work for any recent Ubuntu or Debian based linux installation, make adjustments as needed. Pwm needs a MySql Database or AD to store some settings. This is not covered in this guide. This guide assumes you are installing PWM 1.7.x. PWM versions 1.9 and greater require at least tomcat 8.5 or greater and cannot used with 16.04's default packages. 
 
   1. Install the needed packages  
 
