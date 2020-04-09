@@ -56,7 +56,7 @@ esac
   
 exit $RETVAL  
 ```  
-Once you have saved the file, make it set permissions and make it executable  
+Once you have saved the file, set permissions and make it executable  
 ``` sudo chmod +x /etc/init.d/tomcat ```  
   
 Now register the service using  
