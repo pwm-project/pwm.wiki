@@ -61,7 +61,7 @@ esac
 exit $RETVAL  
 ```  
 Once you have saved the file, set permissions and make it executable  
-``` sudo chmod +x /etc/init.d/tomcat ```  
+``` sudo chmod 0755 /etc/init.d/tomcat ```  
   
 Now register the service using  
 ``` sudo update-rc.d tomcat defaults ```  
@@ -93,7 +93,7 @@ ExecStop=/opt/tomcat/bin/shutdown.sh
 WantedBy=multi-user.target
 ```
 Once you have saved the file, set permissions and make it executable  
-``` sudo chmod +x /etc/systemd/system/tomcat.service ```  
+``` sudo chmod 0755 /etc/systemd/system/tomcat.service ```  
   
 Now register the service using  
 ``` sudo systemctl enable tomcat.service ```  
