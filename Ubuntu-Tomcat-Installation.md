@@ -12,7 +12,9 @@ Navigate to https://tomcat.apache.org/download-90.cgi and download the latest To
 ``` sudo chmod -R 0755 /opt/tomcat/bin ```  
 ``` sudo chmod -R 0777 /opt/tomcat/logs ```  
    
-### Step 3: Create a startup script 
+### Step 3: Create either a (A) init.d or (B) systemd script, do not try and create both.  
+  
+### Step 3 (A): Create init.d startup script 
 Use the below script to create a new file under /etc/init.d/ named 'tomcat'. Please adjust the ```INST_PATH``` variable to where you have installed Tomcat  
 ```
 #!/bin/bash  
@@ -62,7 +64,39 @@ Once you have saved the file, set permissions and make it executable
 Now register the service using  
 ``` sudo update-rc.d tomcat defaults ```  
   
+### Step 3(B): Create systemd script
+Use the below script to create a new file under /etc/systemd/system/ named 'tomcat.service'. Please adjust the variables to where you have installed Tomcat and where your JDK is located.  
+```
+[Unit]
+Description=Apache Tomcat
+After=network.target
+
+[Service]
+Type=forking
+PIDFile=/var/run/tomcat.pid
+User=tomcat
+Group=tomcat
+
+# Tomcat variables
+Environment='JAVA_HOME=/opt/jdks/java-11-openjdk'
+Environment='CATALINA_PID=/var/run/tomcat.pid'
+Environment='CATALINA_HOME=/opt/tomcat'
+Environment='CATALINA_BASE=/opt/tomcat'
+Environment='CATALINA_OPTS=-Xms256M -Xmx2048M -XX:+UseParallelGC -server'
+
+ExecStart=/opt/tomcat/bin/startup.sh
+ExecStop=/opt/tomcat/bin/shutdown.sh
+
+[Install]
+WantedBy=multi-user.target
+```
+Once you have saved the file, set permissions and make it executable  
+``` sudo chmod +x /etc/systemd/system/tomcat.service ```  
+  
+Now register the service using  
+``` sudo systemctl enable tomcat.service ```  
+   
 Now you can startup Tomcat
-```sudo service tomcat start ``` OR ``` sudo /etc/init.d/tomcat start```  
+```sudo /etc/init.d/tomcat start ``` OR ``` sudo systemctl start tomcat```  
  
 Source installation complete!  
