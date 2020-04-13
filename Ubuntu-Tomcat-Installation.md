@@ -4,15 +4,15 @@ For this example, Tomcat will be installed to /opt/tomcat
   
 Navigate to https://tomcat.apache.org/download-90.cgi and download the latest Tomcat 9.x distribution. Unzip this file into ```/opt/``` and rename to ```tomcat``` so that it is ```/opt/tomcat```. This just makes it easier to update down the road without using version numbers. 
   
-### Step 1: Create tomcat user and group  
+### Step 1: Create tomcat user and add to group  
 ```sudo useradd -c "Apache Tomcat" -r -s /usr/sbin/nologin tomcat ```  
-```sudo addgroup tomcat```  
 ```sudo adduser tomcat tomcat```  
   
 ### Step 2: Set permissions  
 ``` sudo chown -R tomcat:tomcat /opt/tomcat ```  
-``` sudo chmod -R 0755 /opt/tomcat/bin ```  
-``` sudo chmod -R 0777 /opt/tomcat/logs ```  
+``` sudo chmod -R 0755 /opt/tomcat/bin/*.sh ```  
+``` sudo chmod -R 0664 /opt/tomcat/logs ```  
+``` sudo chmod -R 0755 /opt/tomcat/webapps ```
    
 ### Step 3: Create either a (A) init.d or (B) systemd script, do not try and create both.  
   
