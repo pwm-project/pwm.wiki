@@ -98,7 +98,13 @@ Once you have saved the file, set permissions and make it executable
 Now register the service using  
 ``` sudo systemctl enable tomcat.service ```  
    
+### Step 4: Start Tomcat
 Now you can startup Tomcat
 ```sudo /etc/init.d/tomcat start ``` OR ``` sudo systemctl start tomcat```  
  
 Source installation complete!  
+  
+### Recommended: Harden Tomcat  
+Read the below guide and make the adjustments that you are able to for your environment. Remember, PWM can set passwords for any of your directory accounts so ensure it is secure and is using security best practices.  
+  
+https://tomcat.apache.org/tomcat-9.0-doc/security-howto.html  
