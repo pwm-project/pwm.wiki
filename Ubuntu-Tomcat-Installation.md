@@ -86,6 +86,9 @@ Environment='CATALINA_HOME=/opt/tomcat'
 Environment='CATALINA_BASE=/opt/tomcat'
 Environment='CATALINA_OPTS=-Xms256M -Xmx2048M -XX:+UseParallelGC -server'
 
+# Taken from https://stackoverflow.com/a/58301082 
+WorkingDirectory=/opt/tomcat/bin
+
 ExecStart=/opt/tomcat/bin/startup.sh
 ExecStop=/opt/tomcat/bin/shutdown.sh
 
