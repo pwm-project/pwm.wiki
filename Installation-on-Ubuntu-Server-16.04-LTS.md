@@ -56,8 +56,7 @@ Installing on Linux server is a breeze. This installation guide is specifically 
 
   1. Now go to http://server-ip:8080/pwm/  
       * Configure pwm  
-      * I'll update later with more on PWM configuring, for now here is a guide I used but its for 1.7.1  
-         https://goo.gl/1PWh3i to get PWM up and running with some trial and error.  
+
   
   1. Test away but when done configuring I highly suggest to secure with a cert! _**WARNING: Until you secure 
      your site passwords are being sent in the clear!**_
