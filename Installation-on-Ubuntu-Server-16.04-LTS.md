@@ -1,6 +1,8 @@
 #### Recommended, See https://github.com/pwm-project/pwm/wiki/Ubuntu-Tomcat-Installation to install the latest version of tomcat from source. PWM requires the latest version of 8.5 which 16.04 does not provide. You should also use 9.x in any case.  
+
+### UPDATE: I am working on revising this guide to use Ubuntu Server 20.04 LTS. Our current install failed during migration to a Virtual Machine and I rather start over from scratch and reload the dB. Also Ubuntu Server 16.04 LTS is only supported till April 2021. I had updated my instance of Ubuntu Server to 18.04 LTS without any issues to PWM. So bare with me while I go through this process. ~ T3chGuy77 (02/11/2021)
     
-Installing on Linux server is a breeze. This installation guide is specifically for Ubuntu Server 16.04 LTS. But it should work for any recent Ubuntu or Debian based linux installation, make adjustments as needed. Pwm needs a MySql Database or AD to store some settings. This is not covered in this guide. This guide assumes you are installing PWM 1.7.x. PWM versions 1.9 and greater require at least tomcat 8.5 or greater and cannot used with 16.04's default packages. 
+Installing on Linux server is a breeze. This installation guide is specifically for Ubuntu Server 16.04 LTS. But it should work for any recent Ubuntu or Debian based linux installation, make adjustments as needed. Pwm needs a MySql Database or AD to store some settings. This is not covered in this guide. This guide assumes you are installing PWM 1.7.x. PWM versions 1.9 and greater require at least tomcat 8.5 or greater and cannot be used with 16.04's default packages. 
 
   1. Install the needed packages  
 
