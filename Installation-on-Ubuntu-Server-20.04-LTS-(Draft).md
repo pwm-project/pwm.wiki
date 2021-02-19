@@ -45,8 +45,13 @@ Run a MySQL Security Script to harden security for MySql
 Install PHPMyAdmin to manage the MySQL database
   > `sudo apt-get install -y phpmyadmin`
   > TIP: Don't forget to store/save your password in your favorite password manager app. BitWarden is free and OpenSource!
+  > Feel free to secure PHPMyAdmin but at this stage you might cause other issues configuring down below. I usually secure everything last.
 
-Now create yo
+Now create your pwm databasse using PHPMyAdmin by going to http://<servername-or-ip>/phpmyadmin
+  > NOTE: I had to change the privilages on my phpmyadmin database user created during the phpmyadmin install process
+  > `sudo mysql`
+  > `flush privileges;`
+  > `GRANT ALL PRIVILEGES ON *.* TO 'myUsernameCreatedEarlier'@'localhost;`
 
 Install and Configure AutoMySQLBackup for automatic daily, weekly and monthly MySQL backups
   > `sudo apt-get install automysqlbackup`
