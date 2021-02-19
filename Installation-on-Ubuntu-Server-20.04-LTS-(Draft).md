@@ -51,7 +51,7 @@ Now create your pwm databasse using PHPMyAdmin by going to http://<servername-or
   > NOTE: I had to change the privilages on my phpmyadmin database user created during the phpmyadmin install process
   > `sudo mysql`
   > `flush privileges;`
-  > `GRANT ALL PRIVILEGES ON *.* TO 'myUsernameCreatedEarlier'@'localhost;`
+  > `GRANT ALL PRIVILEGES ON *.* TO 'myUsernameCreatedEarlier'@'localhost';`
 
 Install and Configure AutoMySQLBackup for automatic daily, weekly and monthly MySQL backups
   > `sudo apt-get install automysqlbackup`
