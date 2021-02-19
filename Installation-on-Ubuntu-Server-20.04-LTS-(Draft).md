@@ -37,14 +37,14 @@ Install current version of MySql 8
 
 Run a MySQL Security Script to harden security for MySql
   > `sudo mysql_secure_installation`
-   TIP: Don't forget to store/save your password in your favorite password manager app. BitWarden is free and OpenSource!
+  > TIP: Don't forget to store/save your password in your favorite password manager app. BitWarden is free and OpenSource!
 
  Click this link for more information
  https://mariadb.com/kb/en/mysql_secure_installation/
 
 Install PHPMyAdmin to manage the MySQL database
   > `sudo apt-get install -y phpmyadmin`
-  TIP: Don't forget to store/save your password in your favorite password manager app. BitWarden is free and OpenSource!
+  > TIP: Don't forget to store/save your password in your favorite password manager app. BitWarden is free and OpenSource!
 
 Now create yo
 
