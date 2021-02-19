@@ -3,7 +3,7 @@ These instructions will have you store the PWM created user data, questions & an
 First let's run updates and install them before starting so you get all the latest version of the tools below
   > `sudo apt-get -y update && sudo apt-get -y upgrade`
 
-Install the needed packages
+## Install the needed packages
 
 Install Apache2
   > `sudo apt-get install -y apache2`
@@ -12,11 +12,11 @@ Install PHP
   > `sudo apt-get install -y php libapache2-mod-php`
 
 Install Tomcat9 & Tomcat9 Tools
-  `sudo apt-get install -y tomcat9 tomcat9-docs tomcat9-examples tomcat9-admin`
+>   `sudo apt-get install -y tomcat9 tomcat9-docs tomcat9-examples tomcat9-admin`
 
 Add roles and a user to tomcat in order to install .war files trough the browser later on: Edit /etc/tomcat9/tomcat-users.xml and add the following as children of tomcat-users. I added mine at the bottom before the </tomcat-users>
 
-`sudo vi /etc/tomcat9/tomcat-user.xml`
+> `sudo vi /etc/tomcat9/tomcat-user.xml`
 
     `<role rolename="manager-gui"/>`
     `<role rolename="admin-gui"/>`
@@ -24,10 +24,10 @@ Add roles and a user to tomcat in order to install .war files trough the browser
     `<user username="YourUsernameChange" password="YourPasswordChange" roles="manager-gui,admin-gui,manager-script"/>`
 
 Restart tomcat for changes to take effect 
-  `sudo service tomcat9 restart`
+>  `sudo service tomcat9 restart`
 
 Note: Restarting may take long (couple of minutes for me). You can install haveged entropy gathering daemon to greatly reduce tomcat startup delays, but this is not required: 
-  `sudo apt-get install -y haveged`
+  > `sudo apt-get install -y haveged`
 
 Install OpenJDK(Java Development Kit)
   `sudo apt install -y openjdk-14-jre-headless`
