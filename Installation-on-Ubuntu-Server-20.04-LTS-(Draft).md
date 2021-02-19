@@ -1,15 +1,15 @@
 These instructions will have you store the PWM created user data, questions & answers and store them in MySQL securely. You can also store them in Active Directory by creating 
 
 First let's run updates and install them before starting so you get all the latest version of the tools below
-  `sudo apt-get -y update && sudo apt-get -y upgrade`
+  > `sudo apt-get -y update && sudo apt-get -y upgrade`
 
 Install the needed packages
 
 Install Apache2
-  `sudo apt-get install -y apache2`
+  > `sudo apt-get install -y apache2`
 
 Install PHP
-  `sudo apt-get install -y php libapache2-mod-php`
+  > `sudo apt-get install -y php libapache2-mod-php`
 
 Install Tomcat9 & Tomcat9 Tools
   `sudo apt-get install -y tomcat9 tomcat9-docs tomcat9-examples tomcat9-admin`
