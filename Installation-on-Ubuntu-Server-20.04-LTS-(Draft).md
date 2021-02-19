@@ -117,6 +117,6 @@ Test away but when done configuring I highly suggest to secure with a cert! WARN
 
 To secure follow the Tomcat9 instructions below
 https://tomcat.apache.org/tomcat-9.0-doc/ssl-howto.html
-That's it, enjoy PWM!!
+That's it, enjoy PWM!!  ~T3chGuy77
 
 Still a work in progress......
