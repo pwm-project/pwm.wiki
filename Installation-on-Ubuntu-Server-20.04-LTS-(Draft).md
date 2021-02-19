@@ -110,14 +110,15 @@ Locate your tomcat9 webapps folder, mine was located at /var/lib/tomcat9/webapps
 
   find the following section and change it accordingly
     > `<param-name>applicationPath</param-name>`
-    > `<param-value>/home/YourHomeFolder/pwm-data</param-value`>   
-     
-    >`sudo service tomcat8 restart`
+    > `<param-value>/home/YourHomeFolder/pwm-data</param-value>` 
+    > `sudo service tomcat8 restart`
    
 
 Now go to http://server-ip:8080/pwm/
 
-Configure pwm
+Configure pwm....
+  `Still working on adding these steps as some are not super apparent what needs to be done
+`
 Test away but when done configuring I highly suggest to secure with a cert! WARNING: Until you secure your site (https) passwords are potentially being sent in the clear!
 
 To secure follow the Tomcat9 instructions below
