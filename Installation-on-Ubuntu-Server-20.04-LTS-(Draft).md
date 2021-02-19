@@ -49,9 +49,9 @@ Install PHPMyAdmin to manage the MySQL database
 
 Now create your pwm databasse using PHPMyAdmin by going to http://<servername-or-ip>/phpmyadmin
   > NOTE: I had to change the privilages on my phpmyadmin database user created during the phpmyadmin install process
-  > `sudo mysql`
-  > `flush privileges;`
-  > `GRANT ALL PRIVILEGES ON *.* TO 'myUsernameCreatedEarlier'@'localhost';`
+   `sudo mysql`
+   `flush privileges;`
+   `GRANT ALL PRIVILEGES ON *.* TO 'myUsernameCreatedEarlier'@'localhost';`
 
 Install and Configure AutoMySQLBackup for automatic daily, weekly and monthly MySQL backups
   > `sudo apt-get install automysqlbackup`
