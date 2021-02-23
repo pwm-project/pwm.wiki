@@ -1,4 +1,4 @@
-These instructions will have you store the PWM created user data, questions & answers and store them in MySQL securely. You can also store them in Active Directory by creating 
+These instructions will have you store the PWM created user data, questions & answers and store them in MySQL securely. You can also store them in Active Directory by creating... (researching...)
 
 First let's run updates and install them before starting so you get all the latest version of the tools below
   > `sudo apt-get -y update && sudo apt-get -y upgrade`
@@ -14,7 +14,7 @@ First let's run updates and install them before starting so you get all the late
 ### Install Tomcat9 & Tomcat9 Tools
 >   `sudo apt-get install -y tomcat9 tomcat9-docs tomcat9-examples tomcat9-admin`
 
-Add roles and a user to tomcat in order to install .war files trough the browser later on: Edit /etc/tomcat9/tomcat-users.xml and add the following as children of tomcat-users. I added mine at the bottom before the </tomcat-users>
+Add roles and a user to tomcat in order to install .war files trough the browser later on: Edit `/etc/tomcat9/tomcat-users.xml` and add the following as children of tomcat-users. I added mine at the bottom before the </tomcat-users>
 
 > `sudo vi /etc/tomcat9/tomcat-user.xml`
 
@@ -38,7 +38,7 @@ Note: Restarting may take long (couple of minutes for me). You can install haveg
 Run a MySQL Security Script to harden security for MySql
   > `sudo mysql_secure_installation`
 
-  > TIP: Don't forget to store/save your password in your favorite password manager app. BitWarden is free and OpenSource!
+  > **TIP:** Don't forget to store/save your password in your favorite password manager app. BitWarden is free and OpenSource!
 
  Click this link for more information
  https://mariadb.com/kb/en/mysql_secure_installation/
@@ -46,7 +46,7 @@ Run a MySQL Security Script to harden security for MySql
 ### Install PHPMyAdmin to manage the MySQL database
   > `sudo apt-get install -y phpmyadmin`
 
-  > TIP: Don't forget to store/save your password in your favorite password manager app. BitWarden is free and OpenSource!
+  > **TIP:** Don't forget to store/save your password in your favorite password manager app. BitWarden is free and OpenSource!
   > Feel free to secure PHPMyAdmin but at this stage you might cause other issues configuring down below. I usually secure everything last.
 
 Now create your pwm databasse using PHPMyAdmin by going to http://<servername-or-ip>/phpmyadmin
