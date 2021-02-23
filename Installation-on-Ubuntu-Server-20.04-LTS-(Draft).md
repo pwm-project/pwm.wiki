@@ -8,10 +8,10 @@ First let's run updates and install them before starting so you get all the late
 ### Install Apache2
   > `sudo apt-get install -y apache2`
 
-Install PHP
+### Install PHP
   > `sudo apt-get install -y php libapache2-mod-php`
 
-Install Tomcat9 & Tomcat9 Tools
+### Install Tomcat9 & Tomcat9 Tools
 >   `sudo apt-get install -y tomcat9 tomcat9-docs tomcat9-examples tomcat9-admin`
 
 Add roles and a user to tomcat in order to install .war files trough the browser later on: Edit /etc/tomcat9/tomcat-users.xml and add the following as children of tomcat-users. I added mine at the bottom before the </tomcat-users>
