@@ -29,10 +29,10 @@ Restart tomcat for changes to take effect
 Note: Restarting may take long (couple of minutes for me). You can install haveged entropy gathering daemon to greatly reduce tomcat startup delays, but this is not required: 
   > `sudo apt-get install -y haveged`
 
-Install OpenJDK(Java Development Kit)
+### Install OpenJDK(Java Development Kit)
   > `sudo apt install -y openjdk-14-jre-headless`
 
-Install current version of MySql 8
+### Install current version of MySql 8
   > `sudo apt install -y mysql-server`
 
 Run a MySQL Security Script to harden security for MySql
@@ -42,7 +42,7 @@ Run a MySQL Security Script to harden security for MySql
  Click this link for more information
  https://mariadb.com/kb/en/mysql_secure_installation/
 
-Install PHPMyAdmin to manage the MySQL database
+### Install PHPMyAdmin to manage the MySQL database
   > `sudo apt-get install -y phpmyadmin`
   > TIP: Don't forget to store/save your password in your favorite password manager app. BitWarden is free and OpenSource!
   > Feel free to secure PHPMyAdmin but at this stage you might cause other issues configuring down below. I usually secure everything last.
@@ -54,7 +54,7 @@ Now create your pwm databasse using PHPMyAdmin by going to http://<servername-or
    >`flush privileges;`
    >`GRANT ALL PRIVILEGES ON *.* TO 'myUsernameCreatedEarlier'@'localhost';`
 
-Install and Configure AutoMySQLBackup for automatic daily, weekly and monthly MySQL backups
+### Install and Configure AutoMySQLBackup for automatic daily, weekly and monthly MySQL backups
 
   > `sudo apt-get install automysqlbackup`
   > `sudo nano /etc/automysqlbackup/automysqlbackup.conf`
@@ -80,7 +80,7 @@ Run the following to make your first database backups
 AutoMySQLBackup should already automatically run daily but in case it does not run the following command  
   > `sudo ln -s /usr/local/bin/automysqlbackup /etc/cron.daily/`
 
-Install PWM through your webrowser(I suggest Firefox as Chrome has issues uploading the war file)
+### Install PWM through your webrowser(I suggest Firefox as Chrome has issues uploading the war file)
 
 Download the latest version from https://www.pwm-project.org/artifacts/pwm/ and extract the pwm.war file
 Go to http://server-ip:8080/manager/html in your browser and login when prompted with the credentials defined in `/etc/tomcat9/tomcat-users.xml`
