@@ -5,7 +5,7 @@ First let's run updates and install them before starting so you get all the late
 
 ## Install the needed packages
 
-Install Apache2
+### Install Apache2
   > `sudo apt-get install -y apache2`
 
 Install PHP
