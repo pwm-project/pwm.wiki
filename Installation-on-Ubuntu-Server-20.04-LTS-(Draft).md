@@ -105,6 +105,26 @@ Example commands if you want to create the folder in `/home/YourHomeFolder/`
 
 `sudo chown tomcat:tomcat /home/YourHomeFolder/pwm-data/`
 
+If you create a folder outside of /home (for example: /media/pwm) you need to make changes in tomcat9 service file as follows.
+(Credit Bruce Wood. https://groups.google.com/d/embed/msg/pwm-general/_G8t6p-ygis/uOE2TwfgBQAJ)
+`sudo vi /lib/systemd/system/tomcat9.service`
+under
+[Service]
+# Configuration
+add:
+`Environment="PWM_APPLICATIONPATH=/media/pwm"`
+
+under
+[Service]
+# Security
+add:
+`ReadWritePaths=/media/pwm`
+
+Than you need to reload the dameon.
+`systemctl daemon-reload`
+`systemctl enable --now tomcat9`
+`service tomcat9 restart`
+
 Tell pwm about the newly created folder
 
 > `sudo vi /etc/default/tomcat9`
@@ -118,7 +138,7 @@ Note: If you rename the war for example to password.war, pwd.war, or idm.war, ch
 
 Restart tomcat9 for the changes to take effect 
 
-   > `sudo service tomcat8 restart`
+   > `sudo service tomcat9 restart`
 
 Sometimes this above method does not work for the 5083 error, then try the below and while not idea due to PWM upgrades would wipe it out, it does work.
 
@@ -131,7 +151,7 @@ Locate your tomcat9 webapps folder, mine was located at `/var/lib/tomcat9/webapp
     `<param-name>applicationPath</param-name>`
     `<param-value>/home/YourHomeFolder/pwm-data</param-value>` 
 
- >    `sudo service tomcat8 restart`
+ >    `sudo service tomcat9 restart`
    
 
 Now go to http://server-ip:8080/pwm/
