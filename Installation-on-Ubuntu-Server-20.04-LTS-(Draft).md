@@ -108,15 +108,23 @@ Example commands if you want to create the folder in `/home/YourHomeFolder/`
 If you create a folder outside of /home (for example: /media/pwm) you need to make changes in tomcat9 service file as follows.
 (Credit Bruce Wood. https://groups.google.com/d/embed/msg/pwm-general/_G8t6p-ygis/uOE2TwfgBQAJ)
 `sudo vi /lib/systemd/system/tomcat9.service`
+
 under
+
 `[Service]`
+
 `# Configuration`
+
 add:
+
 `Environment="PWM_APPLICATIONPATH=/media/pwm"`
 
 under
+
 `[Service]`
+
 `# Security`
+
 add:
 `ReadWritePaths=/media/pwm`
 
