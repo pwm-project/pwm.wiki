@@ -129,9 +129,9 @@ add:
 `ReadWritePaths=/media/pwm`
 
 Than you need to reload the dameon.
-`systemctl daemon-reload`
-`systemctl enable --now tomcat9`
-`service tomcat9 restart`
+> `systemctl daemon-reload`
+> `systemctl enable --now tomcat9`
+> `service tomcat9 restart`
 
 Tell pwm about the newly created folder
 
