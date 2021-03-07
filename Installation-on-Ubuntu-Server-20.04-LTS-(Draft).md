@@ -109,14 +109,14 @@ If you create a folder outside of /home (for example: /media/pwm) you need to ma
 (Credit Bruce Wood. https://groups.google.com/d/embed/msg/pwm-general/_G8t6p-ygis/uOE2TwfgBQAJ)
 `sudo vi /lib/systemd/system/tomcat9.service`
 under
-[Service]
-# Configuration
+`[Service]`
+`# Configuration`
 add:
 `Environment="PWM_APPLICATIONPATH=/media/pwm"`
 
 under
-[Service]
-# Security
+`[Service]`
+`# Security`
 add:
 `ReadWritePaths=/media/pwm`
 
