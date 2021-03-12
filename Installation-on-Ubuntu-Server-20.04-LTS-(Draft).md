@@ -108,7 +108,7 @@ under
 
 add:
 
-`Environment="PWM_APPLICATIONPATH=/media/pwm"`
+`Environment="PWM_APPLICATIONPATH=/home/YourHomeFolder/pwm-data/"`
 
 under
 
@@ -117,7 +117,7 @@ under
 `# Security`
 
 add:
-`ReadWritePaths=/media/pwm`
+`ReadWritePaths=/home/YourHomeFolder/pwm-data/`
 
 Than you need to reload the dameon.
 > `sudo systemctl daemon-reload`
