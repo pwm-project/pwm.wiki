@@ -38,7 +38,7 @@ Note: Restarting may take long (couple of minutes for me). You can install haveg
 Run a MySQL Security Script to harden security for MySql
   > `sudo mysql_secure_installation`
 
-  > **TIP:** Don't forget to store/save your password in your favorite password manager app. [Bitwarden](https://bitwarden.com/)is free and OpenSource!
+  > **TIP:** Don't forget to store/save your password in your favorite password manager app. [Bitwarden](https://bitwarden.com/) is free and OpenSource!
 
  Click this link for more information
  https://mariadb.com/kb/en/mysql_secure_installation/
@@ -46,10 +46,10 @@ Run a MySQL Security Script to harden security for MySql
 ### Install PHPMyAdmin to manage the MySQL database
   > `sudo apt-get install -y phpmyadmin`
 
-  > **TIP:** Don't forget to store/save your password in your favorite password manager app. [Bitwarden](https://bitwarden.com/)is free and OpenSource!
+  > **TIP:** Don't forget to store/save your password in your favorite password manager app. [Bitwarden](https://bitwarden.com/) is free and OpenSource!
   > Feel free to secure PHPMyAdmin but at this stage you might cause other issues configuring down below. I usually secure everything last.
 
-Now create your pwm databasse using PHPMyAdmin by going to http://<servername-or-ip>/phpmyadmin
+Now create your pwm databasse using PHPMyAdmin by going to `http://<servername-or-ip>/phpmyadmin`
   > NOTE: I had to change the privilages on my phpmyadmin database user created during the phpmyadmin install process
 
    >`sudo mysql`
