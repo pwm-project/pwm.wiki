@@ -62,25 +62,26 @@ Now create your pwm databasse using PHPMyAdmin by going to `http://<servername-o
 
   > `sudo apt-get install automysqlbackup`
 
-To change the configuration of AutoMySQLBackkup edit the following config file:
+(Optional) To change the configuration of AutoMySQLBackkup edit the following config file:
   > `sudo vi /etc/default/automysqlbackup'
 
-Backup are created by AutoMYSQLBackup in the folowing location
+The backup files are created by AutoMySQLBackup in the following location:
   > `/var/lib/automysqlbackup`
 
-Run the following to make your first database backups  
+Run the following to make your first database backups:  
   > `sudo automysqlbackup`
 
 AutoMySQLBackup should already automatically run daily but in case it does not run the following command  
   > `sudo ln -s /usr/local/bin/automysqlbackup /etc/cron.daily/`
 
-### Install PWM through your webrowser(I suggest Firefox as Chrome has issues uploading the war file)
+### Install PWM through your browser(I suggest Firefox as Chrome has issues uploading the war file)
 
 Download the latest version from https://www.pwm-project.org/artifacts/pwm/ and extract the pwm.war file
 Go to http://server-ip:8080/manager/html in your browser and login when prompted with the credentials defined in `/etc/tomcat9/tomcat-users.xml`
 I renamed the pwm-2.0.0-SNAPSHOT.war to pwm.war as this is what TomCat9 uses to name your website. Use the gui to install the pwm.war file by uploading it. Then you have to start the pwm website after it uploads and deploys the war file.
 
-If you have issues issues with this, then you can upload pwm.war to the webapps folder located at `/var/lib/tomcat9/webapps/` instead.
+If you have issues issues with this, then you can upload pwm.war to the webapps folder located at `/var/lib/tomcat9/webapps/` instead. Then restart Tomcat9 to deploy
+  > `sudo service tomcat9 restart'
 
 If you go to your pwm website a this point you will get a 5083 ERROR_ENVIRONMENT_ERROR (application path is not specified) on the site, please follow next step
 
@@ -119,11 +120,11 @@ add:
 `ReadWritePaths=/media/pwm`
 
 Than you need to reload the dameon.
-> `systemctl daemon-reload`
+> `sudo systemctl daemon-reload`
 
-> `systemctl enable --now tomcat9`
+> `sudo systemctl enable --now tomcat9`
 
-> `service tomcat9 restart`
+> `sudo service tomcat9 restart`
 
 Tell pwm about the newly created folder
 
