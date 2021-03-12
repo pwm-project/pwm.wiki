@@ -156,8 +156,8 @@ Locate your tomcat9 webapps folder, mine was located at `/var/lib/tomcat9/webapp
 
 (Optional) If you would prefer to use port 80 vs telling users to go to :8080 run the following command to forward port 80 & 443 traffic to 8080 & 8443
 
- >    `sudo /sbin/iptables -t nat -I PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 8080`
- >    `sudo /sbin/iptables -t nat -I PREROUTING -p tcp --dport 443 -j REDIRECT --to-port 8443`  
+     `sudo /sbin/iptables -t nat -I PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 8080`
+     `sudo /sbin/iptables -t nat -I PREROUTING -p tcp --dport 443 -j REDIRECT --to-port 8443`  
 
 
 Now go to `http://server-ip:8080/pwm/`     (or `http://server-ip/pwm` if you did the port forwarding above)     
