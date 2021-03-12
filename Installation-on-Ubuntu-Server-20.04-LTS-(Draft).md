@@ -62,22 +62,11 @@ Now create your pwm databasse using PHPMyAdmin by going to `http://<servername-o
 
   > `sudo apt-get install automysqlbackup`
 
-  > `sudo nano /etc/automysqlbackup/automysqlbackup.conf`
+To change the configuration of AutoMySQLBackkup edit the following config file:
+  > `sudo vi /etc/default/automysqlbackup'
 
-    `CONFIG_mysql_dump_username='root'`
-    `CONFIG_mysql_dump_password='password'`
-    `CONFIG_mysql_dump_host='localhost'`
-    `CONFIG_backup_dir='/var/backup/db'`
-    `CONFIG_do_monthly="01"`
-    `CONFIG_do_weekly="5"`
-    `CONFIG_rotation_daily=6`
-    `CONFIG_rotation_weekly=35`
-    `CONFIG_rotation_monthly=150`
-    `CONFIG_mysql_dump_port=3306`
-    `CONFIG_mysql_dump_compression='gzip'`
-
-Create a directory for storing MySQL backups
-  > `sudo mkdir /var/backup`
+Backup are created by AutoMYSQLBackup in the folowing location
+  > `/var/lib/automysqlbackup`
 
 Run the following to make your first database backups  
   > `sudo automysqlbackup`
