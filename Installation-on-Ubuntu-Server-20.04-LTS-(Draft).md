@@ -40,7 +40,7 @@ Run a MySQL Security Script to harden security for MySql
 
   > **TIP:** Don't forget to store/save your password in your favorite password manager app. [Bitwarden](https://bitwarden.com/) is free and OpenSource!
 
- Click this link for more information
+ Click this link for more information on this MySQL security hardening process
  https://mariadb.com/kb/en/mysql_secure_installation/
 
 ### Install PHPMyAdmin to manage the MySQL database
