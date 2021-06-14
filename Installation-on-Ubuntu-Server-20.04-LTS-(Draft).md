@@ -16,7 +16,7 @@ First let's run updates and install them before starting so you get all the late
 
 Add roles and a user to tomcat in order to install .war files trough the browser later on: Edit `/etc/tomcat9/tomcat-users.xml` and add the following as children of tomcat-users. I added mine at the bottom before the </tomcat-users>
 
-> `sudo vi /etc/tomcat9/tomcat-user.xml`
+> `sudo vi /etc/tomcat9/tomcat-users.xml`
 
     `<role rolename="manager-gui"/>`
     `<role rolename="admin-gui"/>`
