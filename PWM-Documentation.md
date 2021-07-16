@@ -2,8 +2,8 @@
 
 === pwm.war distribution ===
 PWM will work on any platform that meets the following minimum requirements:
-* Java SE 8 or greater.  We recommend [AdoptOpenJDK](https://adoptopenjdk.net/).
-* Java Application Server - Java Servlet Container v3.0 (Apache Tomcat v7 or greater).
+* Java 11 or greater.  We recommend [AdoptOpenJDK](https://adoptopenjdk.net/).
+* Java Application Server - Java Servlet Container v3.0 (Apache Tomcat v8 or greater).
 * 512 MB of Java heap memory. Heavily utilized sites may require larger heap sizes up to 1GB.
 * 5 GB of disk space for the LocalDB for default configurations.
 
