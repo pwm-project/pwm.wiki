@@ -76,7 +76,7 @@ AutoMySQLBackup should already automatically run daily but in case it does not r
 
 ### Install PWM through your browser(I suggest Firefox as Chrome has issues uploading the war file)
 
-Download the latest version from https://www.pwm-project.org/artifacts/pwm/ and extract the pwm.war file
+Download the latest WAR version and rename the war file to pwm.war if it isn't already.
 Go to http://server-ip:8080/manager/html in your browser and login when prompted with the credentials defined in `/etc/tomcat9/tomcat-users.xml`
 I renamed the pwm-2.0.0-SNAPSHOT.war to pwm.war as this is what TomCat9 uses to name your website. Use the gui to install the pwm.war file by uploading it. Then you have to start the pwm website after it uploads and deploys the war file.
 
