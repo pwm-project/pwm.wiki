@@ -28,7 +28,7 @@ Installing on Linux server is a breeze. This installation guide is specifically 
      * Note: Restarting may take long (couple of minutes for me). You can install haveged entropy gathering daemon to greatly reduce tomcat startup delays, but this is not required: `sudo apt-get install -y haveged`
 
   1. Install PWM through your webbrowser 
-      * Download the latest version and extract the pwm.war file out of the zip file.
+      * Download the latest WAR version and rename the war file to pwm.war if it isn't already.
       * Go to http://server-ip:8080/manager/html in your browser and login when prompted with the credentials defined in `/etc/tomcat8/tomcat-users.xml`
       * Use the gui to install the pwm.war file
          * If you have issues  issues with this, then you can upload pwm.war to the webapps folder
