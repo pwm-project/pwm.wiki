@@ -1,3 +1,1 @@
 Welcome to the PWM Wiki!
-
-Please help us migrate the outdated [PWM v1.7 documentation](https://docs.google.com/document/d/1BBHPcOUxZytrqncYFInTaY2PXgW5p1EmzwV8zcpspRg/pub) to the [[PWM Documentation]] page.
