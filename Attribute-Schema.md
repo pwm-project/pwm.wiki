@@ -1,2 +1,2 @@
-LDIF's are located in the ldif/src/main/resources/ldif folder   
+LDIF's are located in the `ldif/src/main/resources/ldif` folder   
 [https://github.com/pwm-project/pwm/tree/master/ldif/src/main/resources/ldif](https://github.com/pwm-project/pwm/tree/master/ldif/src/main/resources/ldif)
