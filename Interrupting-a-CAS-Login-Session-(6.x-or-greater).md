@@ -15,7 +15,8 @@ checkResponses - Checks if security questions have been configured
 checkProfile - Checks the user's profile with the defined settings in the Update Profile module  
 checkAll - Checks everything
 
-## Create a new groovy script, named interrupt.groovy for example
+## Create a new groovy script, named interrupt.groovy for example    
+In the script, adjust value for pwm_check and pwm_url as needed.
 ````    
 import org.apereo.cas.interrupt.InterruptResponse
 import org.apereo.cas.web.support.*
