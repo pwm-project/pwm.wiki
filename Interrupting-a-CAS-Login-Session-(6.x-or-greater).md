@@ -4,6 +4,13 @@ You can force any login that is made through CAS to be interrupted by PWM by usi
 CAS setup, ClearPass enabled and Interrupts enabled using groovy    
 [https://apereo.github.io/cas/development/webflow/Webflow-Customization-Interrupt.html](https://apereo.github.io/cas/development/webflow/Webflow-Customization-Interrupt.html)    
 
+CAS settings would look like
+````
+cas.interrupt.core.force-execution=true
+cas.interrupt.core.trigger-mode=AFTER_SSO
+cas.interrupt.groovy.location=file:/etc/cas/scripts/interrupt.groovy
+````
+    
 PWM setup using CAS SSO for Login with ClearPass
 
 ## Info:
