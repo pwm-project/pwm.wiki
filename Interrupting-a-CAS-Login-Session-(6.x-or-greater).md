@@ -39,6 +39,14 @@ def run(final Object... args) {
         
     //Set below to true/false to enable/disable the script instead of changing cas.properties when it needs to be turned off
     interrupt_enabled = true;
+
+    //Defaults
+    message = "";
+    redirect_to = [link1: ""];
+    block = false;
+    sso_enabled = true;
+    interrupt_flow = false;
+    auto_redirect = true;
     
     if (interrupt_enabled) {
         logger.debug("Interrupt: Feature is enabled, evaluating for actions");
@@ -46,12 +54,6 @@ def run(final Object... args) {
         logger.debug("Interrupt: Attributes {}", attributes);
         logger.debug("Interrupt: Service {}", service);
         logger.debug("Interrupt: Registered Service {}", registeredService);
-        message = "";
-        redirect_to = [link1: ""];
-        block = false;
-        sso_enabled = true;
-        interrupt_flow = false;
-        auto_redirect = true;
 
         if (registeredService) {
             svc_ticket = WebUtils.getServiceTicketFromRequestScope(requestContext);
