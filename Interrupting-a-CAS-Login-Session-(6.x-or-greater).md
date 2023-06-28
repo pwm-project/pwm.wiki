@@ -64,7 +64,7 @@ def run(final Object... args) {
             // checkProfile = Checks the user's profile with the defined settings in the Update Profile module
             // checkAll = Checks everything
             pwm_check = "checkAll";
-            pwm_url = "https://pwm.domain.com/pwm/private/CommandServlet?processAction=" + pwm_check + "&forwardURL=" + svc_location + "?ticket=" + svc_ticket;
+            pwm_url = "https://pwm.domain.com/pwm/private/CommandServlet?processAction=" + pwm_check + "&forwardURL=" + svc_location + "&ticket=" + svc_ticket;
             
             auto_redirect = true;
             interrupt_flow = true;
