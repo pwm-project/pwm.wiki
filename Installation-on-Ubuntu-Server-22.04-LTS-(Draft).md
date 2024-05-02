@@ -1,5 +1,5 @@
-I created these instructions by starting with this great base document:
-https://github.com/pwm-project/pwm/wiki/Installation-on-Ubuntu-Server-20.04-LTS-(Draft)
+I created these instructions by starting with this great base document:  
+https://github.com/pwm-project/pwm/wiki/Installation-on-Ubuntu-Server-20.04-LTS-(Draft)  
 I have modified them to be an install on Ubuntu 22.04 LTS. I have also removed apache2 and phpmyadmin, as I prefer to use the command line to create and configure. Without phpmyadmin, apache2 wasn't needed either.
 These instructions will have you store the PWM created user data, questions & answers and store them in MySQL securely.
 
