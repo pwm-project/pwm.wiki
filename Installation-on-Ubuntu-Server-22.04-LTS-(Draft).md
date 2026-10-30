@@ -111,7 +111,7 @@ under
 add:
 `ReadWritePaths=/var/lib/tomcat9/pwm-data/`
 
-Than you need to reload the dameon.  
+Then you need to reload the dameon.  
     `sudo systemctl daemon-reload`  
 Make sure tomcat is enabled  
     `sudo systemctl enable --now tomcat9`  
